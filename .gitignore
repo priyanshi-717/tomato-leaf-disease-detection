@@ -1,0 +1,40 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/
+data/
+*.zip
+
+# Model checkpoints
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+.DS_Store
+api.log
+*.log
+
+# Local dataset manifest
+artifacts/clean_dataset_manifest.csv

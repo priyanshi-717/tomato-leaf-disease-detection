@@ -1,0 +1,10 @@
+{
+    "model": "ResNet50 Fine-tuned",
+    "validation_accuracy": 98.45218352681039,
+    "test_accuracy": 0.9879253567508233,
+    "macro_precision": 0.9869981738115257,
+    "macro_recall": 0.9831808973521852,
+    "macro_f1": 0.9849377804786904,
+    "test_images": 1822,
+    "inference_time_seconds": 9.601667404174805
+}
